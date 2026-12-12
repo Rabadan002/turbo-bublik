@@ -57,15 +57,39 @@ async function benchmark(cfg){
    window.dispatchEvent(new Event('blur'));await step()
    check(tele().state==='paused','Focus loss');await hit(0);check(tele().state==='paused','Inactive window accepted a command');window.dispatchEvent(new Event('focus'));await step();tap('Enter');await step();key('KeyW',true)
    report.reconnected=tele()
-   const viewed=[false,false]
+// Drive towards two different pickup lanes using measured lateral motion.
+   // Passive full throttle can miss every active pickup in a busy field.
+   // No car, inventory, spawn, cooldown or simulation clock is written here.
+   const viewed=[false,false],used=[]
+   let last=tele(),lateral=[0,0]
    while(tele().time<35&&viewed.some(x=>!x)){
-     const pilots=tele().pilots
-     for(const i of [0,1])if(!viewed[i]&&pilots[i].bag.length){
+     const now=tele(),pilots=now.pilots,dt=now.time-last.time
+     if(dt>0){
+       for(const i of [0,1])lateral[i]+=(Math.max(-15,Math.min(15,(pilots[i].u-last.pilots[i].u)/dt))-lateral[i])*.43
+     }
+     last=now
+     const lane=pilots[0].u+.39*lateral[0]-4.3
+     key('KeyA',lane>1.12);key('KeyD',lane< -1.12)
+     key('KeyW',pilots[0].speed<42);key('KeyS',pilots[0].speed>47)
+     const turn=(-4.3-pilots[1].u-lateral[1]*.27)*.22
+     pad.axes[0]=Math.max(-.8,Math.min(.8,turn))
+     for(const i of [0,1]){
+       const before=tele().pilots
+       if(viewed[i]||!before[i].bag.length)continue
        if(i)await hit(12);else tap('KeyX')
-       await step();viewed[i]=tele().pilots[i].used>0
+       await step()
+       const after=tele().pilots
+       check(before[1-i].used===after[1-i].used,'Item fired for the other pilot')
+       if(after[i].used===before[i].used+1){
+         viewed[i]=true
+         used.push({pilot:i,at:tele().time,kind:before[i].bag[0],before:before.map(p=>p.used),after:after.map(p=>p.used)})
+       }
      }
      await step()
    }
+   for(const k of ['KeyW','KeyS','KeyA','KeyD'])key(k,false)
+   pad.axes[0]=0
+   report.acquisitions=used
    report.items=viewed;report.motors=window.__vibrations
    check(viewed.every(Boolean),'No independent pickup/use')
    report.race=tele();report.audio=window.turboAudio?.();report.metrics=window.turboMetrics()
