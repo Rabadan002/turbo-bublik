@@ -295,14 +295,19 @@ export class View{
     this.follow=this.views[0].follow
     race.renderState=new RenderState(race)
     this.render(race,0,0,false)
-    if(race.traffic.length||race.pickups.length){
-      // Warm the traffic, cutout decals and item shaders on both targets.
-      this.renderer.compile(scene,this.camera)
-      if(this.views.slice(0,this.countViews).some(eye=>eye.seat.opt.mirror)){
-        this.renderer.setRenderTarget(this.mirror.target)
-        this.renderer.compile(scene,this.mirror.cam)
-        this.renderer.setRenderTarget(null)
-      }
+    // A car behind the camera can introduce two different glass passes
+    // and a distant paint program later. Compile hidden LODs before the
+    // countdown, using the same two target colour spaces as the race.
+    if(race.grid.length>1||race.traffic.length||race.pickups.length){
+      const r=this.renderer,previous=r.getRenderTarget()
+      try{
+        r.setRenderTarget(this.optics.enabled&&this.quality===2?this.optics.film:null)
+        await r.compileAsync(scene,this.camera)
+        if(this.views.slice(0,this.countViews).some(eye=>eye.seat.opt.mirror)){
+          r.setRenderTarget(this.mirror.target)
+          await r.compileAsync(scene,this.mirror.cam)
+        }
+      }finally{r.setRenderTarget(previous)}
     }
   }
   positionCamera(eye,race,dt,t,reverse,intro,mode){
