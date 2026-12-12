@@ -15,7 +15,9 @@ function make(id,memory){
   world.time=9;world.rng=()=>.74
   const r=world.rivals.find(v=>v.driver===id),b=r.brain,p=world.p
   for(const v of world.rivals)if(v!==r)v.out=1
-  b.phase=0
+  // The target-line hysteresis starts at the same centre as the body,
+  // independently of the driver's original lateral grid slot.
+  b.phase=0;b.line=0;b.goal=0
   return {r,b,p,world}
 }
 function set(r,s,speed,u=0){

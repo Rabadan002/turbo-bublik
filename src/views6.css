@@ -126,6 +126,11 @@
 #hud.paired6.vertical6 [data-ui=charge]{bottom:8.5rem;right:1.25rem}
 #hud.paired6.vertical6 .cockpit6 [data-ui=bag]{bottom:12.15rem}
 #hud.paired6.vertical6 .cockpit6 [data-ui=status]{bottom:16.32rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=mapBlock],
+#hud.paired6.vertical6 .cockpit6 [data-ui=dial]{bottom:11.27rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=map]{width:9.15rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=guide]{bottom:18.93rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=charge]{bottom:17.98rem}
 #hud.paired6 .watching6>:is([data-ui=notice],[data-ui=bag],[data-ui=guide],[data-ui=dial],[data-ui=running],
  [data-ui=status],[data-ui=tags],[data-ui=mapBlock],[data-ui=charge],[data-ui=flanks],[data-ui=wind],[data-ui=flash]){display:none}
 #hud.paired6 [data-ui=finishBand]{top:1.24rem;background:var(--line6);color:#081321;font:normal 1.22rem/1.2 var(--title);
