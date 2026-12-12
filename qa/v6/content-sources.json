@@ -1,0 +1,406 @@
+{
+  "checked": "2026-12-12",
+  "reference": "https://api.sketchfab.com/v3/models/{uid}",
+  "models": [
+    {
+      "name": "amg",
+      "original": "amg.glb",
+      "pack": "amg.pack",
+      "packBytes": 4678264,
+      "sha256": "33c13f2d2772c47e1ed9c0733c3b227a0b537ae717c28b5af0f88114eb58f2fa",
+      "models": [
+        "amg"
+      ],
+      "textures": 0,
+      "author": "Yan Carvalho (https://sketchfab.com/carvalhoyan)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9",
+      "title": "Mercedes Benz AMG GT",
+      "liveAuthor": "Yan Carvalho",
+      "profile": "carvalhoyan",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "audi",
+      "original": "audi.glb",
+      "pack": "audi.pack",
+      "packBytes": 1725573,
+      "sha256": "c5ab43c441232bfbdce071d28f2fc8ecd9d4145df68663005ddb67fd9e81832b",
+      "models": [
+        "audi"
+      ],
+      "textures": 10,
+      "author": "mexiflush (https://sketchfab.com/mexiflush)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/audi-rs6-avant-5cd2957f114742729290f1f499d2f60d",
+      "title": "Audi RS6 Avant",
+      "liveAuthor": "mexiflush",
+      "profile": "mexiflush",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "bmw",
+      "original": "bmw.glb",
+      "pack": "bmw.pack",
+      "packBytes": 2698327,
+      "sha256": "6905275f580086c835e420d79b10a806be91cc19e45b504de58fb092243312e8",
+      "models": [
+        "bmw"
+      ],
+      "textures": 14,
+      "author": "knitro_builds (https://sketchfab.com/knitro_builds)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/bmw-m4-modified-widebody-knitro-builds-6e325ec23a0f41c08366472b34b8f8c8",
+      "title": "BMW M4 Modified Widebody @knitro_builds",
+      "liveAuthor": "keyframesvisual",
+      "profile": "keyframesvisual",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "city",
+      "original": "city.glb",
+      "pack": "city.pack",
+      "packBytes": 465148,
+      "sha256": "fa5e94955622e96704c4702dfb1f5f6dc560bc99aa7df9889fc73e996e9924b2",
+      "models": [
+        "city"
+      ],
+      "textures": 2,
+      "author": "99.Miles (https://sketchfab.com/99.Miles)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/low-poly-night-city-building-skyline-b0035b8713b048bb8ddf311ee67c28c8",
+      "title": "Low Poly Night City Building Skyline",
+      "liveAuthor": "99.Miles",
+      "profile": "99.Miles",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "fleet",
+      "original": "fleet.glb",
+      "pack": "fleet.pack",
+      "packBytes": 1459968,
+      "sha256": "d563c53ff71482e9d8bdf1b55ced913cbe5ca6abe7a4ce4afb1b186cc7867273",
+      "models": [
+        "compact",
+        "coupe",
+        "hatch",
+        "minivan",
+        "offroad",
+        "pickup",
+        "sedan",
+        "sport",
+        "suv",
+        "wagon"
+      ],
+      "textures": 19,
+      "author": "Comrade1280 (https://sketchfab.com/comrade1280)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+      "title": "Generic passenger car pack",
+      "liveAuthor": "Comrade1280",
+      "profile": "comrade1280",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "man",
+      "original": "man.glb",
+      "pack": "man.pack",
+      "packBytes": 995178,
+      "sha256": "37a3e7ceae2ae839883d0aee3c816a09f8f1fccf4d3a6fee8cc56b8d4b2fac7e",
+      "models": [
+        "man"
+      ],
+      "textures": 4,
+      "author": "DevPoly3D (https://sketchfab.com/DevPoly3D)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/man-tgx-2010-v8-high-detail-semi-truck-34ce748d9a4b4de7b035cfe5cb97f5d1",
+      "title": "MAN TGX 2010 V8 – High-Detail Semi-Truck",
+      "liveAuthor": "DevPoly3D",
+      "profile": "DevPoly3D",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "services",
+      "original": "services.glb",
+      "pack": "services.pack",
+      "packBytes": 1600317,
+      "sha256": "01bd1d26a6bd583fac50b8ac44c3be29d6d61d5e2981887a7b84e47c1c3f52a9",
+      "models": [
+        "ambulance",
+        "bus",
+        "fire",
+        "waste",
+        "road",
+        "school",
+        "taxi",
+        "tow",
+        "van"
+      ],
+      "textures": 17,
+      "author": "Comrade1280 (https://sketchfab.com/comrade1280)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/generic-civil-service-vehicles-pack-8ff2a13f30914932a70c7950cfa58465",
+      "title": "Generic civil service vehicles pack",
+      "liveAuthor": "Comrade1280",
+      "profile": "comrade1280",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "tanker",
+      "original": "tanker.glb",
+      "pack": "tanker.pack",
+      "packBytes": 237861,
+      "sha256": "4d7c23f45c736173a705800415601651b62502d4f5c26f950c821f7df2c31cc2",
+      "models": [
+        "tank"
+      ],
+      "textures": 0,
+      "author": "Unknown Canadian (https://sketchfab.com/Unknown_Canadian)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/gas-tanker-055c6431cdaa440f85e2ac588c4a5ea8",
+      "title": "Gas Tanker",
+      "liveAuthor": "Unknown Canadian",
+      "profile": "Unknown_Canadian",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "gtr",
+      "original": "gtr.glb",
+      "pack": "gtr.pack",
+      "packBytes": 822344,
+      "sha256": "95b364eee272aa596133328a27b979040e1f1f8ff03a0c59e2508c4ddd17bc0c",
+      "models": [
+        "gtr"
+      ],
+      "textures": 4,
+      "author": "jakob.kush367 (https://sketchfab.com/jakob.kush367)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/nissan-gt-r-29516e2e739c44b8a6edf2ca87d780d7",
+      "title": "Nissan Gt-r",
+      "liveAuthor": "Red",
+      "profile": "jakob.kush367",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "pine",
+      "original": "pine.glb",
+      "pack": "pine.pack",
+      "packBytes": 157657,
+      "sha256": "8184131c3c4ff3855e0c3e03248a8878775377d2be18ddbfe2e36dd886f46566",
+      "models": [
+        "pine"
+      ],
+      "textures": 1,
+      "author": "JAdams (https://sketchfab.com/IGamEFry88)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/pine-tree-fbd656918d5e4126b82c7b41432aff5f",
+      "title": "Pine_Tree",
+      "liveAuthor": "JAdams",
+      "profile": "IGamEFry88",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/w201",
+      "original": "cars/w201.glb",
+      "used": false,
+      "bytes": 14536184,
+      "sha256": "b3e14a61d3de2127f4b68254e4c8c2f2f19efbffe028984c7ed0f3fbf625aa9b",
+      "triangles": 185750,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/1982-mercedes-w201-9b2ea34482654173a7f421aab8f1b287",
+      "title": "1982 Mercedes W201",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/amgone",
+      "original": "cars/amgone.glb",
+      "used": false,
+      "bytes": 4757756,
+      "sha256": "6799087411ff4265df27f137b75347e95f011d0e09f12bec450ed44856b11830",
+      "triangles": 222535,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/transparency-mercedes-amg-one-31e09c5fe7a04ef2b47f998485de9cf6",
+      "title": "Transparency Mercedes AMG One",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/gtrfina",
+      "original": "cars/gtrfina.glb",
+      "used": false,
+      "bytes": 6048816,
+      "sha256": "0f6a8a59632ea74147fe1744946a7fce83bb033b4b3fda6ed1cf747bb89ef066",
+      "triangles": 141499,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/1995-mclaren-f1-gtr-fina-9bfec98a70ee4e06b4c4d27075024186",
+      "title": "1995 McLaren F1 GTR Fina",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/gtrgulf",
+      "original": "cars/gtrgulf.glb",
+      "used": false,
+      "bytes": 5144688,
+      "sha256": "847f810b317b786dd1ec7534b697825f43751727d7dfdf5b141bfc83c3473955",
+      "triangles": 153350,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/1995-mclaren-f1-gtr-gulf-53fa60661c65428d91af66a7f22544b6",
+      "title": "1995 McLaren F1 GTR Gulf",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/longtail",
+      "original": "cars/longtail.glb",
+      "used": false,
+      "bytes": 1538736,
+      "sha256": "50ad24d2b824c35105cf823b51825c4955a9c89910bdd004c041c65e2ef6b159",
+      "triangles": 55976,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Bored SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/1997-mclaren-f1-gtr-longtail-cf161185b6f14fcca5686198e84ce479",
+      "title": "1997 McLaren F1 GTR Longtail",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/clkdtm",
+      "original": "cars/clkdtm.glb",
+      "used": false,
+      "bytes": 6287140,
+      "sha256": "cbdf079cae11f681030b8b5d14ffb57b4283cb20658ac37e962402865ab6a46b",
+      "triangles": 115304,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/2002-mercedes-clk-dtm-d2-1ac40bd3aa164a98bfaae1d137eae060",
+      "title": "2002 Mercedes CLK DTM D2",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/ccoupedtm",
+      "original": "cars/ccoupedtm.glb",
+      "used": false,
+      "bytes": 8891968,
+      "sha256": "929dced4759d7e4f5711e562350cf6fef3962d924d5fb5038c93c677519a9de6",
+      "triangles": 190247,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/2018-mercedes-c-coupe-dtm-5708f2acc5ef40839b6eb50970e1c173",
+      "title": "2018 Mercedes C-Coupé DTM",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "cars/sls",
+      "original": "cars/sls.glb",
+      "used": false,
+      "bytes": 2848804,
+      "sha256": "91f2ece1407fdce192eff8a1af88a6723161ae7be3d00780caef9619f3610db3",
+      "triangles": 123849,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/mercedes-sls-safety-car-1c7ce092d4e4410dab3d7d02dc87a6a2",
+      "title": "Mercedes SLS Safety Car",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "tracks/spa",
+      "original": "tracks/spa.glb",
+      "used": false,
+      "bytes": 37824116,
+      "sha256": "b241f2972856475b817c494cf9c2788bf3395106810da245bcee4c76c5e5827e",
+      "triangles": 934427,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Love SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/circuit-de-spa-francorchamps-2022-layout-ac681fbf548144498c130c3aa0adeb54",
+      "title": "Circuit de Spa-Francorchamps 2022 layout",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "tracks/marina",
+      "original": "tracks/marina.glb",
+      "used": false,
+      "bytes": 9923656,
+      "sha256": "56149dbdb82d48c22d7bbca7c0cbcee6289fc5ca212bbd5da2d7f78b8460c26e",
+      "triangles": 572501,
+      "required": [
+        "KHR_draco_mesh_compression",
+        "KHR_texture_basisu"
+      ],
+      "author": "Dave Bored SketchFab (https://sketchfab.com/Tyler_Dave)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/marina-bay-street-circuit-e665d831c57546609d4c15287a6107b7",
+      "title": "Marina Bay Street Circuit",
+      "liveAuthor": "Dave Love SketchFab",
+      "profile": "Tyler_Dave",
+      "liveLicense": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "lod",
+      "pack": "lod.pack",
+      "sha256": "11fa8a0c1e19a3be8d549d8b214ebab6e8b7513e87f38e192cef9fa38d04721d",
+      "packBytes": 446607,
+      "models": [
+        "bmw-lod",
+        "audi-lod",
+        "amg-lod",
+        "gtr-lod",
+        "man-lod"
+      ]
+    }
+  ]
+}

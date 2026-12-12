@@ -1,0 +1,16 @@
+node_modules/
+release/
+temp/
+desktop/bin/
+desktop/obj/
+*.zip
+*.exe
+*.mp4
+*.wav
+*.ico
+qa/*
+!qa/v6/
+qa/v6/*
+!qa/v6/content-sources.json
+private/
+*.lnk

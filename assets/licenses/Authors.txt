@@ -1,0 +1,14 @@
+Турбо Бублик 6.0 • Bublik Games • Открытый заезд
+Персонажи вымышлены. Шлемы, рисунки и дополнительные кузова созданы для игры. Авторские права на оригинальный код и оформление сохраняются у правообладателей.
+Модели, изменения и авторы перечислены в разделе assets/models. Окружение и панорамы перечислены в assets/road.
+Музыка, шумы и работа двигателя генерируются игрой локально. Записанные сторонние фонограммы не используются.
+Графика Three.js 0.180.0 (MIT), postprocessing 6.39.6 (Zlib). Шрифты Rubik и Russo One (OFL).
+Модули, которые были адаптированы для этой игры:
+APEX FORMULA (BridgeMind, MIT) https://github.com/bridge-mind/apex-formula — расчёт траектории, управление и шины.
+Slipstream (thompgt, MIT) https://github.com/thompgt/slipstream — модель шин и подвески.
+Engine Sound Generator (Antonio-R1, MIT) https://github.com/Antonio-R1/engine-sound-generator — синтез звука двигателя.
+Turbo Kart Rally (BridgeMind, MIT) https://github.com/bridge-mind/turbo-kart-rally — следящая камера и награда за занос.
+postprocessing (Raoul van Rüschen, Zlib) https://github.com/pmndrs/postprocessing — библиотечный MipmapBlurPass и отдельный слой источников света.
+SuperTuxKart https://github.com/supertuxkart/stk-code изучался как пример тактики. Его код и игровые ресурсы отсутствуют в сборке.
+
+Apex Overdrive (Bello Mohammed, MIT) https://github.com/MrShaaba/apex-overdrive — независимые источники ввода, деление кадра, интерполяция записей и карьера. В игре собственная реализация с адаптацией приёмов из оригинала.
