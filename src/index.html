@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' data: blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; worker-src data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="theme-color" content="#10141a">
+<title>Турбо Бублик 6.0</title>
+<link rel="icon" type="image/png" href="ICON_HERE">
+<style>STYLE_HERE</style>
+</head>
+<body>
+<svg style="position:absolute" width="0" height="0" aria-hidden="true"><defs>
+<symbol id="left" viewBox="0 0 24 24"><path d="M15.5 4 7 12l8.5 8"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m8 4 8.5 8L8 20"/></symbol>
+<symbol id="chevrons" viewBox="0 0 28 24"><path d="m3 4 8.5 8L3 20M15 4l8.5 8-8.5 8"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M4 22V3h16v12H4"/><path d="M4 3h8v6H4zm8 6h8v6h-8z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="route" viewBox="0 0 24 24"><path d="M3 19h13a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h9"/><circle cx="19" cy="5" r="2"/><circle cx="4" cy="19" r="2"/></symbol>
+<symbol id="level" viewBox="0 0 24 24"><path d="M4 20v-4m5 4v-9m5 9V7m5 13V3" stroke-width="3"/></symbol>
+<symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><path d="M2.5 10c6-1.6 12-1.6 19 0M3 11c5 .4 8 5 8 10M21 11c-5 .4-8 5-8 10"/><circle cx="12" cy="12" r="1.25"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5"/><path d="M9 2h6m-3 6v5l3 2"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6m-6 0 6-6"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 1 3 14h8l-1 9L21 9h-8z" stroke-width="1" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><path d="M9.3 9a2.8 2.8 0 1 1 4.2 2.5c-1.5.8-1.5 1.4-1.5 2.1M12 17v.1"/></symbol>
+</defs></svg>
+<main id="stage">
+  <canvas id="world"></canvas>
+  <section id="home" hidden>
+    <header>
+      <h1><i></i><i></i><i></i>ТУРБО БУБЛИК <strong>6.0</strong></h1>
+      <div id="top">
+        <button data-act="choose" id="garage"><span id="picked"></span><span id="chooseLabel"></span><span class="key sq">□</span></button>
+        <button data-act="records" id="records" aria-label="Рекорды"><svg><use href="#flag"/></svg></button>
+        <button data-act="settings" id="tune" aria-label="Настройки заезда"><svg><use href="#level"/></svg>Настройки</button>
+        <button data-act="info" aria-label="Как играть"><svg><use href="#help"/></svg></button>
+        <button data-act="sound" aria-label="Звук"><svg><use href="#sound"/></svg></button>
+        <button data-act="screen" aria-label="Во весь экран"><svg><use href="#full"/></svg></button>
+        <button data-act="quit" aria-label="Выход" class="native"><svg><use href="#close"/></svg></button>
+      </div>
+    </header>
+    <nav id="play6">
+      <button data-act="start">Один</button>
+      <button data-act="duo"><b>J</b> Вдвоём</button>
+      <button data-act="career"><b>K</b> Карьера</button>
+      <button data-act="custom"><b>L</b> Своя трасса</button>
+    </nav>
+    <div id="setup">
+      <div id="carChoice" class="picker" data-option="car">
+        <div class="overline"><span>ГАРАЖ</span><i></i><span id="carCount">01 / 03</span></div>
+        <div class="carName"><button data-dir="-1" aria-label="Предыдущая машина"><svg><use href="#left"/></svg></button><button data-dir="1" id="model"></button><button data-dir="1" aria-label="Следующая машина"><svg><use href="#right"/></svg></button></div>
+        <div id="series"></div>
+      </div>
+      <div id="specs"></div>
+      <div class="picker" id="paints" data-option="paint" aria-label="Цвет машины"></div>
+      <div id="choices"></div>
+      <button id="go" data-act="start"><span class="key">×</span>НА СТАРТ<svg><use href="#chevrons"/></svg></button>
+    </div>
+    <button id="modeInfo" data-act="routes">
+      <span id="scenic"></span><span id="caption"><small></small><b></b><span></span></span>
+      <canvas id="plan" width="424" height="264"></canvas>
+    </button>
+    <footer><span id="padStatus"></span><span><b>□</b> Гонщик</span><span><b>L1 &nbsp; R1</b> Машина</span><span><b>L3</b> Настройки</span><span><b>△</b> Управление</span></footer>
+  </section>
+  <section id="hud" hidden>
+    <div id="flash"></div><div id="wind"></div>
+    <div id="mirror" hidden></div><div id="tags"></div>
+    <div id="running"></div><div id="bag"></div><div id="status"></div><div id="intro" hidden></div>
+    <div id="raceHeader">
+      <div id="rank"><span id="face"></span><div><small id="metric"></small><b id="position"></b><span id="denom"></span></div></div>
+      <div id="routeProgress"><div id="travel"></div><svg><use href="#flag"/></svg><span></span></div>
+      <div id="timer"><svg><use href="#clock"/></svg><span></span></div>
+      <button data-act="pause" id="pauseButton" aria-label="Пауза"><svg><use href="#pause"/></svg></button>
+    </div>
+    <div id="notice"></div>
+    <div id="charge" hidden><span></span><i></i><i></i><i></i></div>
+    <div id="flanks" hidden><i></i><i></i></div>
+    <div id="count"></div>
+    <div id="guide"></div>
+    <div id="mapBlock"><canvas width="572" height="496" id="map"></canvas><div id="travelStats"></div></div>
+    <div id="dial">
+      <svg viewBox="0 0 200 200" id="tach">
+        <circle cx="100" cy="100" r="90" class="base"/>
+        <g transform="rotate(140 100 100)">
+          <circle cx="100" cy="100" r="86" pathLength="360" stroke-dasharray="260 360" class="track"/>
+          <circle cx="100" cy="100" r="86" pathLength="360" stroke-dasharray="0 360" id="revs"/>
+          <circle cx="100" cy="100" r="94" pathLength="360" stroke-dasharray="0 219 41 360" class="red"/>
+        </g><g id="ticks"></g>
+      </svg>
+      <div id="wear"></div><div id="gear"></div><div id="speed"><b>0</b><span>км/ч</span></div>
+      <div id="boost"><svg><use href="#bolt"/></svg><div><i></i></div><span class="key">×</span></div>
+    </div>
+    <div id="touch"><button data-control="left">◀</button><button data-control="right">▶</button>
+    <button data-control="hand">Занос</button><button data-control="brake">Тормоз</button><button data-control="gas">Газ</button><button data-control="boost">Нитро</button></div>
+  </section>
+  <div id="caption6" hidden></div>
+  <div id="film6" hidden>
+    <div><strong></strong><b></b><small></small><span></span></div>
+    <input type="range" min="0" max="1" value="0" step=".01" aria-label="Перемотка">
+    <nav><button data-act="yes">Пауза  ×</button><button data-act="left">−5 с  ←</button><button data-act="right">+5 с  →</button><button data-act="next">Пилот  Q / E</button><button data-act="camera">Камера  C / △</button><button data-act="choose">Темп  G / □</button><button data-act="again">Реванш</button><button data-act="back">Назад  Esc</button></nav>
+  </div>
+  <section id="modal" hidden><div id="panel" role="dialog" aria-modal="true">
+    <button class="back" data-act="back" aria-label="Назад"><svg><use href="#close"/></svg></button>
+    <h2></h2><div id="content"></div><div id="actions"></div>
+  </div></section>
+  <div id="loading"><h2>ТУРБО БУБЛИК <strong>6.0</strong></h2><div></div></div>
+</main>
+<script>GAME_HERE</script></body>
+</html>
+

@@ -1,0 +1,135 @@
+/* One HUD per viewport. The split seam and instrument colours move with
+   the driver, irrespective of the selected input device or screen order. */
+.pilot6{position:absolute;inset:0;overflow:hidden}
+.pilot6 .driver6{display:none}
+#hud.cinema>.pilot6:not([hidden]){display:block!important}
+#hud.cinema>.pilot6>:not([data-ui=tags]){display:none!important}
+#hud .calm6.boosting [data-ui=wind]{opacity:.14}
+#hud.paired6{background:transparent}
+#hud.paired6 .pilot6{--line6:#ffcf39;--glass6:#081323ec;inset:auto 0 auto 0;height:50%;top:0;
+ background:linear-gradient(180deg,#06132165,transparent 25%,transparent 72%,#07132264)}
+#hud.paired6 #pilot2{--line6:#59f4f3}
+#hud.paired6:not(.swapped6) #pilot2,#hud.paired6.swapped6 #pilot1{top:50%}
+#hud.paired6.vertical6 .pilot6{height:100%;width:50%;top:0;left:0;right:auto}
+#hud.paired6.vertical6:not(.swapped6) #pilot2,#hud.paired6.vertical6.swapped6 #pilot1{top:0;left:50%}
+#hud.paired6:after{content:'';position:absolute;z-index:3;top:50%;left:0;width:100%;height:.18rem;
+ background:#081322;transform:translateY(-50%);box-shadow:0 0 .11rem .06rem #d3edff52;pointer-events:none}
+#hud.paired6.vertical6:after{top:0;left:50%;width:.18rem;height:100%;transform:translateX(-50%)}
+#hud.paired6 [data-ui]{box-sizing:border-box}
+#hud.paired6 [data-ui=touch],#hud.paired6 [data-ui=tach],#hud.paired6 [data-ui=metric],
+#hud.paired6 [data-ui=routeProgress] svg{display:none}
+#hud.paired6 [data-ui=flash],#hud.paired6 [data-ui=wind],#hud.paired6 [data-ui=tags]{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#hud.paired6 [data-ui=flash]{opacity:0;background:radial-gradient(ellipse at 50% 50%,transparent 47%,#f0230050 87%,#f02300bb)}
+#hud.paired6 [data-ui=wind]{opacity:0;transition:opacity .28s;
+ background:repeating-conic-gradient(from 6deg at 50% 42%,transparent 0deg 5deg,#c7f5ff88 5.2deg 5.43deg,transparent 5.52deg 16deg);
+ mask-image:radial-gradient(ellipse at 50% 42%,transparent 47%,#000b 86%,black)}
+#hud.paired6 .boosting:not(.calm6) [data-ui=wind]{opacity:.61}
+#hud.paired6 [data-ui=mirror]{position:absolute;pointer-events:none;border-radius:.39rem;outline:.17rem solid #07101f;
+ box-shadow:0 0 0 .235rem #c6d6ef8a,0 .35rem .72rem #08112560}
+#hud.paired6 [data-ui=raceHeader]{position:absolute;top:1.04rem;left:2.41rem;right:2.41rem;
+ display:flex;align-items:flex-start;gap:.45rem}
+#hud.paired6 [data-ui=rank],#hud.paired6 [data-ui=timer],#hud.paired6 [data-ui=pauseButton],
+#hud.paired6 [data-ui=guide],#hud.paired6 [data-ui=notice],#hud.paired6 [data-ui=dial],
+#hud.paired6 [data-ui=travelStats]{background:var(--glass6);border:.07rem solid #b8cdea4f;border-radius:.43rem}
+#hud.paired6 [data-ui=rank]{display:flex;align-items:center;padding:.23rem .73rem .23rem .26rem;
+ min-width:auto;gap:.55rem;border-left:.23rem solid var(--line6)}
+#hud.paired6 [data-ui=face]{width:3.37rem;height:3.37rem;border-radius:.24rem}
+#hud.paired6 [data-ui=position]{display:inline-block;font:italic 2.37rem/1 var(--title);color:var(--line6);
+ margin-right:.25rem;transform:none}
+#hud.paired6 [data-ui=denom]{color:#ccdae9;font-size:1.08rem;white-space:nowrap}
+#hud.paired6 .driver6{display:block;margin-left:.23rem;padding:0 .31rem 0 .83rem;border-left:.08rem solid #ccd9ea4a}
+#hud.paired6 [data-ui=identity]{display:block;font:normal 1.16rem/1.26 var(--title);white-space:nowrap}
+#hud.paired6 [data-ui=device]{display:block;font-size:.94rem;color:var(--line6);margin-top:.11rem}
+#hud.paired6 [data-ui=timer],#hud.paired6 [data-ui=pauseButton]{height:2.73rem;display:flex;align-items:center;font:normal 1.48rem/1 var(--title);gap:.46rem}
+#hud.paired6 [data-ui=timer]{margin-left:auto;padding:0 .82rem}
+#hud.paired6 [data-ui=timer] svg{color:var(--line6);font-size:1.1rem}
+#hud.paired6 [data-ui=pauseButton]{min-width:2.73rem;font-size:1.17rem}
+#hud.paired6 [data-ui=routeProgress]{position:absolute;left:auto;top:3.19rem;right:0;
+ background:#081321a8;width:15.9rem;height:.3rem;transform:skewX(-11deg)}
+#hud.paired6 [data-ui=travel]{background:var(--line6);height:100%;box-shadow:0 0 .5rem #eafffa55}
+#hud.paired6 [data-ui=routeProgress] span{position:absolute;top:.46rem;right:0;text-align:right;font-size:1.1rem;
+ line-height:1.2;white-space:nowrap;letter-spacing:0;text-shadow:0 .1rem .24rem black,0 0 .43rem #071127,0 .14rem .5rem black}
+#hud.paired6 [data-ui=running]{position:absolute;display:grid;left:2.41rem;top:5.44rem;width:16.5rem;gap:.12rem}
+#hud.paired6 [data-ui=running]>div{display:flex;align-items:center;gap:.45rem;height:1.62rem;
+ padding:.15rem .51rem;font-size:.935rem;background:#071321d9;border-radius:.21rem}
+#hud.paired6 [data-ui=running] .you{background:var(--line6);color:#071321}
+#hud.paired6 [data-ui=running] em{width:1.34rem;text-align:center;font-family:var(--title)}
+#hud.paired6 [data-ui=running] b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hud.paired6 [data-ui=running] small{margin-left:auto;white-space:nowrap;font-size:.91rem}
+#hud.paired6 [data-ui=tags]>div{display:flex;align-items:center;position:absolute;transform-origin:50% 100%;
+ width:max-content;height:2.55rem;font-size:1.04rem;border-radius:.44rem;border:.081rem solid #feffffa0;
+ gap:.56rem;padding-right:.81rem;background:#061221da;box-shadow:0 .22rem .45rem #02081380;white-space:nowrap}
+#hud.paired6 [data-ui=tags] .portrait{width:2.45rem;height:2.45rem;border-radius:.32rem}
+#hud.paired6 [data-ui=tags]>.human6{border:.14rem solid #69f7ff;background:#072b3df2}
+#hud.paired6 [data-ui=tags]>div:before{content:'';position:absolute;left:50%;top:100%;width:.09rem;height:var(--leader,0rem);background:#fff9}
+#hud.paired6 [data-ui=tags]>div:after{content:'';position:absolute;left:50%;translate:-50% 0;bottom:calc(-.49rem - var(--leader,0rem));
+ border-top:.49rem solid white;border-left:.42rem solid transparent;border-right:.42rem solid transparent}
+#hud.paired6 [data-ui=notice],#hud.paired6 [data-ui=guide],#hud.paired6 [data-ui=finishBand]{
+ position:absolute;left:50%;padding:.4rem .8rem;font-size:1.06rem;white-space:nowrap;transform:translateX(-50%);line-height:1.16}
+#hud.paired6 [data-ui=notice]{top:22%;font:normal 1.17rem/1.2 var(--title);color:var(--line6);transform:translateX(-50%) skewX(-10deg)}
+#hud.paired6 [data-ui=guide]{bottom:1.09rem}
+#hud.paired6 [data-ui=notice]:empty,#hud.paired6 [data-ui=guide]:empty{display:none}
+#hud.paired6 [data-ui=count]{position:absolute;top:30%;left:0;width:100%;text-align:center;pointer-events:none;
+ font:normal 5.7rem/1.18 var(--title);transform:skewX(-9deg);color:var(--line6);filter:drop-shadow(.05rem .21rem .48rem #050b18bf)}
+#hud.paired6 [data-ui=count].go{font-size:3.94rem}
+#hud.paired6 [data-ui=mapBlock]{position:absolute;bottom:1rem;left:2.44rem;width:12.9rem;scale:1}
+#hud.paired6 [data-ui=map]{display:block;width:9.83rem;margin:auto;height:auto;filter:drop-shadow(0 .15rem .27rem #0a1622b8)}
+#hud.paired6 [data-ui=travelStats]{display:flex;justify-content:center;align-items:center;min-height:1.81rem;
+ font-size:.897rem;white-space:nowrap;padding:.2rem .51rem;line-height:1.12}
+#hud.paired6 [data-ui=dial]{position:absolute;right:2.42rem;bottom:1.03rem;width:12.06rem;height:6.23rem;scale:1;
+ border-right:.23rem solid var(--line6);filter:none}
+#hud.paired6 [data-ui=gear]{position:absolute;top:.78rem;left:1.29rem;translate:0;
+ font:normal 1.13rem/1.23 var(--title);color:var(--line6);border:.11rem solid currentColor;padding:.04rem .4rem;border-radius:.21rem}
+#hud.paired6 [data-ui=speed]{position:absolute;left:auto;top:.4rem;right:1.03rem;translate:0;text-align:right}
+#hud.paired6 [data-ui=speed] b{font:normal 3rem/1.05 var(--title);display:block;transform:skewX(-9deg)}
+#hud.paired6 [data-ui=speed] span{position:absolute;right:6.06rem;top:2.17rem;font-size:.93rem;color:#c7dded;width:3.5rem;text-align:center}
+#hud.paired6 [data-ui=boost]{display:flex;align-items:center;position:absolute;bottom:.79rem;left:50%;translate:-50% 0;gap:.34rem;color:#49edff;font-size:1.19rem}
+#hud.paired6 [data-ui=boost] div{height:.62rem;width:6.31rem;background:#466375;transform:skewX(-16deg)}
+#hud.paired6 [data-ui=boost] i{display:block;background:currentColor;height:100%;box-shadow:0 0 .54rem #34d7f0}
+#hud.paired6 [data-ui=boost] .key{width:auto;min-width:1.43rem;padding:.04rem .27rem;font-size:.81rem;border-radius:.39rem}
+#hud.paired6 [data-ui=wear]{position:absolute;bottom:.26rem;left:2.13rem;width:7.7rem;height:.14rem;
+ background:linear-gradient(90deg,#54efb8 var(--wear),#eb5844 var(--wear));border-radius:1rem}
+#hud.paired6 [data-ui=bag]{position:absolute;bottom:1.03rem;left:26.3%;translate:-50% 0;text-align:center}
+#hud.paired6 [data-ui=bag]>div{display:flex;justify-content:center;gap:.37rem}
+#hud.paired6 [data-ui=bag] b{display:flex;align-items:center;justify-content:center;gap:.3rem;color:var(--hue);
+ border:.129rem solid currentColor;background:#061422de;border-radius:.36rem;min-width:2.5rem;height:2.5rem;font-size:1.39rem;line-height:1}
+#hud.paired6 [data-ui=bag] .ability{font-size:1.65rem}
+#hud.paired6 [data-ui=bag] .held{padding:0 .57rem;box-shadow:0 0 .96rem #08162999;font-size:1.02rem}
+#hud.paired6 [data-ui=bag] small{display:block;color:white;text-shadow:0 .11rem .32rem black,0 0 .28rem black;font-size:.89rem;margin-top:.34rem;white-space:pre}
+#hud.paired6 [data-ui=status]{position:absolute;bottom:5.16rem;left:26.3%;translate:-50% 0;text-align:center;width:22rem;font-size:1.03rem;text-shadow:0 .18rem .37rem black}
+#hud.paired6 [data-ui=charge]{position:absolute;bottom:1.21rem;right:15.39rem;display:flex;align-items:center;gap:.22rem;
+ padding:.49rem .67rem;background:#051123e8;border-radius:.32rem;transform:skewX(-11deg);font:1rem var(--title)}
+#hud.paired6 [data-ui=charge] span{margin-right:.45rem}
+#hud.paired6 [data-ui=charge] i{width:1.32rem;height:.65rem;background:#405367;box-shadow:inset 0 0 0 .08rem #eef5ff55}
+#hud.paired6 [data-ui=charge] i.filled{background:#59edff;box-shadow:0 0 .62rem #45bafa99}
+#hud.paired6 [data-ui=charge] .filled:nth-child(3){background:#ffcf32}
+#hud.paired6 [data-ui=charge] .filled:nth-child(4){background:#ff6442;box-shadow:0 0 .69rem #ff7347aa}
+#hud.paired6 [data-ui=flanks] i{position:absolute;top:49%;width:1.21rem;height:2.87rem;background:#ffca28;filter:drop-shadow(0 0 .31rem #171523);
+ clip-path:polygon(0 50%,100% 0,100% 33%,60% 50%,100% 67%,100% 100%);opacity:.93}
+#hud.paired6 [data-ui=flanks] i:first-child{left:2.17rem}
+#hud.paired6 [data-ui=flanks] i:last-child{right:2.17rem;transform:scaleX(-1)}
+#hud.paired6.vertical6 [data-ui=raceHeader]{left:1.26rem;right:1.26rem;top:1.36rem}
+#hud.paired6.vertical6 .driver6{position:absolute;left:0;top:4.15rem;min-width:10.34rem;padding:.4rem .68rem;
+ border-radius:.3rem;margin:0;background:var(--glass6);border-left:.21rem solid var(--line6)}
+#hud.paired6.vertical6 [data-ui=timer]{font-size:1.21rem;padding:0 .59rem}
+#hud.paired6.vertical6 [data-ui=timer] svg{display:none}
+#hud.paired6.vertical6 [data-ui=routeProgress]{width:11.83rem}
+#hud.paired6.vertical6 [data-ui=routeProgress] span{font-size:.944rem}
+#hud.paired6.vertical6 [data-ui=running]{display:none}
+#hud.paired6.vertical6 [data-ui=notice]{top:15.8%}
+#hud.paired6.vertical6 [data-ui=dial]{right:1.23rem;bottom:1.52rem}
+#hud.paired6.vertical6 [data-ui=mapBlock]{left:1.06rem;bottom:1.52rem}
+#hud.paired6.vertical6 [data-ui=map]{width:12.2rem}
+#hud.paired6.vertical6 [data-ui=bag]{left:50%;bottom:1.61rem}
+#hud.paired6.vertical6 [data-ui=guide]{bottom:6.57rem}
+#hud.paired6.vertical6 [data-ui=status]{bottom:9.14rem;left:50%;width:19rem}
+#hud.paired6.vertical6 [data-ui=charge]{bottom:8.5rem;right:1.25rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=bag]{bottom:12.15rem}
+#hud.paired6.vertical6 .cockpit6 [data-ui=status]{bottom:16.32rem}
+#hud.paired6 .watching6>:is([data-ui=notice],[data-ui=bag],[data-ui=guide],[data-ui=dial],[data-ui=running],
+ [data-ui=status],[data-ui=tags],[data-ui=mapBlock],[data-ui=charge],[data-ui=flanks],[data-ui=wind],[data-ui=flash]){display:none}
+#hud.paired6 [data-ui=finishBand]{top:1.24rem;background:var(--line6);color:#081321;font:normal 1.22rem/1.2 var(--title);
+ white-space:pre;border-radius:.3rem;padding:.5rem .85rem}
+#hud.paired6.vertical6 [data-ui=finishBand]{top:9.4rem}
+#hud:not(.paired6) .cockpit6 [data-ui=bag]{left:29%;bottom:2.72rem}
+#hud:not(.paired6) .cockpit6 [data-ui=guide]{bottom:12rem}
